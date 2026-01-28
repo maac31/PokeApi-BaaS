@@ -1,0 +1,74 @@
+<section class="contenedor">
+  <header class="encabezado">
+    <h2 class="titulo">Pokémon</h2>
+    <p class="subtitulo">Listado paginado (limit/offset) y búsqueda por nombre.</p>
+  </header>
+
+  <section class="tarjeta filtros">
+    <div class="grid-filtros">
+      <div class="campo">
+        <label class="etiqueta">Buscar por nombre</label>
+        <input [(ngModel)]="nombreBusqueda" placeholder="Ej: pikachu" />
+      </div>
+
+      <div class="campo">
+        <label class="etiqueta">Tamaño de página (limit)</label>
+        <select [(ngModel)]="limit" (change)="cambiarLimit()">
+          <option [ngValue]="10">10</option>
+          <option [ngValue]="20">20</option>
+          <option [ngValue]="50">50</option>
+          <option [ngValue]="100">100</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="acciones">
+      <button class="btn btn-primario" (click)="buscar()" [disabled]="cargando">Buscar</button>
+      <button class="btn btn-secundario" (click)="limpiarBusqueda()" [disabled]="cargando">Limpiar</button>
+      <button class="btn btn-secundario" (click)="cargarListado(limit, 0)" [disabled]="cargando">Volver al listado</button>
+    </div>
+  </section>
+
+  <section *ngIf="cargando" class="tarjeta estado">
+    <span class="badge">Cargando</span>
+    <span>Consultando información...</span>
+  </section>
+
+  <section *ngIf="errorMensaje" class="tarjeta estado error">
+    <span class="badge error">Error</span>
+    <span>{{ errorMensaje }}</span>
+  </section>
+
+  <section *ngIf="sinResultados && !cargando && !errorMensaje" class="tarjeta estado">
+    <span class="badge">Sin resultados</span>
+    <span>No se encontró información.</span>
+  </section>
+
+  <!-- Resultado de búsqueda -->
+  <section *ngIf="resultadoBusqueda && !cargando && !errorMensaje" class="tarjeta resultado">
+    <h3>Resultado</h3>
+    <div class="fila-resultado">
+      <span class="id">#{{ resultadoBusqueda.id }}</span>
+      <span class="nombre">{{ resultadoBusqueda.nombre }}</span>
+    </div>
+  </section>
+
+  <!-- Listado paginado -->
+  <section *ngIf="pagina && !cargando && !errorMensaje" class="barra-resultados">
+    <div class="texto">
+      Offset: <strong>{{ pagina.offset }}</strong> · Limit: <strong>{{ pagina.limit }}</strong> · Total: <strong>{{ pagina.totalRegistros }}</strong>
+    </div>
+
+    <div class="paginacion">
+      <button class="btn btn-secundario" (click)="anterior()" [disabled]="pagina.anteriorOffset === null">Anterior</button>
+      <button class="btn btn-secundario" (click)="siguiente()" [disabled]="pagina.siguienteOffset === null">Siguiente</button>
+    </div>
+  </section>
+
+  <section *ngIf="pagina && !cargando && !errorMensaje" class="grid">
+    <div class="tarjeta pokemon" *ngFor="let p of pagina.resultados">
+      <div class="id">#{{ p.id }}</div>
+      <div class="nombre">{{ p.nombre }}</div>
+    </div>
+  </section>
+</section>

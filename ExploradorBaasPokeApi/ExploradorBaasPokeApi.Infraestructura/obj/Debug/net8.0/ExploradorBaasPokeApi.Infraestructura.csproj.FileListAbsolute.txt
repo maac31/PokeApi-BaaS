@@ -1,0 +1,17 @@
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\bin\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.deps.json
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\bin\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.dll
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\bin\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.pdb
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\bin\Debug\net8.0\ExploradorBaasPokeApi.Aplicacion.dll
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\bin\Debug\net8.0\ExploradorBaasPokeApi.Dominio.dll
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\bin\Debug\net8.0\ExploradorBaasPokeApi.Dominio.pdb
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\bin\Debug\net8.0\ExploradorBaasPokeApi.Aplicacion.pdb
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.csproj.AssemblyReference.cache
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.AssemblyInfoInputs.cache
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.AssemblyInfo.cs
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.csproj.CoreCompileInputs.cache
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\Explorad.D4349EBC.Up2Date
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.dll
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\refint\ExploradorBaasPokeApi.Infraestructura.dll
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ExploradorBaasPokeApi.Infraestructura.pdb
+D:\Ricardo Amaya\Escritorio\POKEAPI\ExploradorBaasPokeApi\ExploradorBaasPokeApi.Infraestructura\obj\Debug\net8.0\ref\ExploradorBaasPokeApi.Infraestructura.dll

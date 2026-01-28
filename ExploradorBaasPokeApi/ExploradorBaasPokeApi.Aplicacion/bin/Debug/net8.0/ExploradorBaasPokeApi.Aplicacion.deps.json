@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ExploradorBaasPokeApi.Aplicacion/1.0.0": {
+        "dependencies": {
+          "ExploradorBaasPokeApi.Dominio": "1.0.0"
+        },
+        "runtime": {
+          "ExploradorBaasPokeApi.Aplicacion.dll": {}
+        }
+      },
+      "ExploradorBaasPokeApi.Dominio/1.0.0": {
+        "runtime": {
+          "ExploradorBaasPokeApi.Dominio.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExploradorBaasPokeApi.Aplicacion/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ExploradorBaasPokeApi.Dominio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

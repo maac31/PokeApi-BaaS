@@ -1,0 +1,6 @@
+@ExploradorBaasPokeApi.Api_HostAddress = http://localhost:5280
+
+GET {{ExploradorBaasPokeApi.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
